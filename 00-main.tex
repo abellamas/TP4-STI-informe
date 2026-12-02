@@ -1,0 +1,181 @@
+% !TeX root = 00-main.tex
+
+\documentclass[12pt,english,openany]{article}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper, margin=2cm]{geometry}
+\usepackage{color}
+\usepackage{times}
+\usepackage{float}
+\usepackage{etoolbox}
+\usepackage{fancyhdr}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{csquotes}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{enumitem}
+\usepackage{indentfirst}       % indent the first line of the section and subsection
+\usepackage{titlesec}          % customizing the section titles
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,      % false: boxed links; true: colored links
+    linkcolor=black,      % color of internal links (sections, pages)
+    citecolor=black,      % color of links to bibliography
+    filecolor=black,      % color of file links
+    urlcolor=black        % color of external links
+}
+\usepackage{longtable}
+\usepackage{pdflscape}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{geometry}
+\usepackage{graphicx}          % Paquete básico para manejar imágenes
+\usepackage[labelfont=bf]{caption}
+\usepackage{subcaption}        % Paquete necesario para el entorno subfigure
+
+\captionsetup[figure]{labelsep=period}
+\pagestyle{fancy}              % set default page style 
+\setlength{\headheight}{14pt}
+\setlist{nolistsep}
+% marcador de datos pendientes (eliminar antes de entregar)
+\newcommand{\pendiente}[1]{\par\noindent\textcolor{red}{\textbf{[PENDIENTE:} #1\textbf{]}}\par}
+\usepackage[sorting=none,backend=biber, style=numeric-comp, maxnames=4]{biblatex}
+%\usepackage[sorting=none,backend=biber, style=apa]{biblatex}
+\addbibresource{Referencias.bib}
+\DeclareNameAlias{author}{family-given}
+
+% --- SOLUCIÓN AL UNDERFULL \VBOX ---
+% Permite que las páginas terminen con una altura natural si hay gráficos grandes,
+% evitando que LaTeX estire el texto verticalmente como un chicle.
+\raggedbottom 
+
+% custom \thebibliography environment
+\makeatletter
+\renewcommand*{\@biblabel}[1]{\hfill#1.}
+\makeatother
+
+% formatting the head rule and the foot rule
+\makeatletter
+\patchcmd{\headrule}{\hrule}{\color{black}\hrule}{}{}
+\patchcmd{\footrule}{\hrule}{\color{black}\hrule}{}{}
+\makeatother
+
+% set first page erase the head rule in the first page
+\fancypagestyle{firstpage}{
+\fancyhead{}
+\fancyfoot{}
+\fancyfoot[LE,RO]{\small \thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{1.5pt}
+}
+
+% custom \maketitle environment
+\makeatletter 
+\def\maketitle{ 
+  \thispagestyle{firstpage} 
+\noindent\includegraphics[width=\linewidth]{Figures/IMA.png}\\
+  {
+   \fontsize{17}{20}\selectfont\sffamily{}  \noindent \MakeUppercase{\textbf{\@title}}
+  
+   \bigskip
+   \fontsize{14}{20}\selectfont\rmfamily{} \noindent \@author
+  } 
+} 
+\makeatother 
+
+% setting the standard headers and footers
+\fancyhead{}
+\fancyfoot{}
+\fancyhead[RE,RO]{\small \textbf{Instrumentos y Mediciones Acústicas} 01/12/2026}
+\fancyfoot[RE,RO]{\small \thepage}
+\renewcommand{\headrulewidth}{1.5pt}
+\renewcommand{\footrulewidth}{1.5pt}
+
+%custom section appearance
+\titleformat{\section}
+  {\fontsize{14}{14}\normalfont\sffamily\bfseries}
+  {\thesection.}{1em}{}                % insert a point after the section number like the original .doc file
+
+\titleformat{\subsection}
+  {\normalfont\sffamily\bfseries}
+  {\thesubsection}{1em}{} 
+
+\titleformat{\subsubsection}
+  {\normalfont\sffamily\small}
+  {\textit{\thesubsubsection}}{1em}\textit{{}}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%% PLEASE INSERT PAPER TITLE HERE
+\title{Medición de inteligibilidad del sistema de P.A. de emergencias del Hipódromo Argentino de Palermo}
+
+%%% PLEASE INSERT AUTHOR AND AFFILIATIONS HERE
+\author{Octavio Beneyte
+\\
+{\small \textit{Universidad Nacional de Tres de Febrero, Ingeniería de Sonido, Caseros, Buenos Aires, Argentina
+\\ email: octavio.beneyte@gmail.com}}
+\medskip
+\\
+Pedro Fernandez Ridano
+\\
+\medskip
+{\small \textit{Universidad Nacional de Tres de Febrero, Ingeniería de Sonido, Caseros, Buenos Aires, Argentina
+\\email: petafridano@gmail.com}}
+\medskip
+\\
+Abel Mauricio Lamas
+\\
+\medskip
+{\small \textit{Universidad Nacional de Tres de Febrero, Ingeniería de Sonido, Caseros, Buenos Aires, Argentina
+\\email: abellamasm@gmail.com}}
+\medskip
+\\
+Fausto Piloni
+\\
+\medskip
+{\small \textit{Universidad Nacional de Tres de Febrero, Ingeniería de Sonido, Caseros, Buenos Aires, Argentina
+\\email: faustopiloni@gmail.com}}
+}
+
+
+\begin{document}
+
+\maketitle
+
+\renewcommand{\abstractname}{}
+\begin{abstract}
+\noindent
+\textit{Resumen - Se evaluó la inteligibilidad del sistema de avisos de emergencia de las gradas del Hipódromo Argentino de Palermo. Se midieron $168$ respuestas al impulso en $38$ posiciones con barridos emitidos por las bocinas del sistema, y se registraron con micrófono calibrado el habla del sistema y el ruido durante una jornada de carreras. El STI se calculó por el método indirecto de IEC $60268$-$16$:$2020$ y el $ALcons$ con la relación empírica de Farina. Con el habla y el ruido reales, el STI medio es $0{,}49$ ($ALcons \approx 12~\%$) y sólo el $68~\%$ de las posiciones supera $0{,}45$. La grada A es la zona crítica ($STI = 0{,}41$). La principal limitación es la relación señal-ruido en las octavas extremas. Se encontró una correlación moderada ($r \approx 0{,}4$) entre $(\tau_e)_{min}$ y el STI, y se proponen soluciones y recomendaciones de evaluación.}
+
+\vspace{0.5cm}
+\noindent \textit{Palabras Clave: Inteligibilidad de la palabra, STI, ALcons, Sistemas de voz para emergencias, Respuesta al impulso, Duración efectiva de la autocorrelación.}
+\end{abstract}
+
+\begin{sloppypar}
+
+\input{01-introduccion}
+\input{02-estado-del-arte}
+\input{03-marco-teorico}
+\input{04-procedimiento}
+\input{05-resultados-y-analisis}
+\input{06-conclusiones}
+\newpage
+\input{07-preguntas}
+
+\newpage
+\printbibliography
+
+\newpage
+\appendix
+\input{09-anexo-a}
+\input{10-anexo-b}
+\input{11-anexo-c}
+
+\end{sloppypar}
+
+\end{document}
