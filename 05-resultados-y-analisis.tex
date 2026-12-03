@@ -24,23 +24,23 @@ La Figura~\ref{fig:rf_timeline} muestra el registro de la jornada de carreras co
 \label{fig:habla_ruido}
 \end{figure}
 
-\subsubsection{STI y $ALcons$}
+\subsubsection{STI y ALcons}
 
-La Figura~\ref{fig:sti_zonas} presenta el STI de cada posición por zona, junto con el resumen de cada una. Los valores individuales, con su incertidumbre, se listan en el Anexo~A. Con el habla y el ruido entre carreras, el STI medio del lugar es $0{,}49 \pm 0{,}08$ (desvío entre posiciones), con valores entre $0{,}32$ y $0{,}64$. El $68~\%$ de las posiciones alcanza $STI \ge 0{,}45$ y el $53~\%$ alcanza $0{,}50$. La grada A es la zona más desfavorable ($0{,}41$; $ALcons = 18{,}5~\%$) y la grada C la más favorable ($0{,}59$; $7{,}1~\%$). Con el ruido tras la llegada, el STI medio baja a $0{,}42$.
+La Figura~\ref{fig:sti_zonas} presenta el STI de cada posición por zona, junto con el resumen de cada una. Los valores individuales, con su incertidumbre, se listan en el Anexo~A. Con el habla y el ruido entre carreras, el STI medio del lugar es $0{,}49 \pm 0{,}08$ (desvío entre posiciones), con valores entre $0{,}32$ y $0{,}64$. El $68~\%$ de las posiciones alcanza $\mathrm{STI} \ge 0{,}45$ y el $53~\%$ alcanza $0{,}50$. La grada A es la zona más desfavorable ($0{,}41$; $\mathrm{ALcons} = 18{,}5~\%$) y la grada C la más favorable ($0{,}59$; $7{,}1~\%$). Con el ruido tras la llegada, el STI medio baja a $0{,}42$.
 
 \begin{figure}[!htb]
 \centering
 \includegraphics[width=0.85\linewidth]{Figures/sti_zonas.pdf}
-\caption{STI por posición en cada zona, con el ruido entre carreras y con el ruido tras la llegada (las barras indican la media de cada condición). Debajo, el resumen por zona: STI medio y mínimo, $ALcons$ estimado (Ec.~\ref{eq:alcons}), posiciones con $STI \ge 0{,}45$ y nivel de habla.}
+\caption{STI por posición en cada zona, con el ruido entre carreras y con el ruido tras la llegada (las barras indican la media de cada condición). Debajo, el resumen por zona: STI medio y mínimo, ALcons estimado (Ec.~\ref{eq:alcons}), posiciones con $\mathrm{STI} \ge 0{,}45$ y nivel de habla.}
 \label{fig:sti_zonas}
 \end{figure}
 
-Para identificar la causa de la pérdida, la Figura~\ref{fig:mti} compara el $MTI$ por octava calculado sólo con la respuesta al impulso ($MTI_0$, efecto del sistema y del recinto) con el obtenido con el habla y el ruido reales ($MTI$). La respuesta temporal degrada poco y de forma pareja ($MTI_0 \approx 0{,}55$ a $0{,}83$ entre $250~\text{Hz}$ y $8~\text{kHz}$), salvo en la grada A, donde es más baja por llegadas tardías de bocinas lejanas ($D_{50} \approx 0{,}4$ en octavas medias, frente a $0{,}5$ a $0{,}9$ en el resto). Al agregar el ruido, las octavas de $125~\text{Hz}$, $4$ y $8~\text{kHz}$ (que suman el $48~\%$ del peso del índice) caen a $MTI$ entre $0$ y $0{,}58$ por falta de señal. El ruido es, por lo tanto, la causa dominante: lleva el STI medio de $0{,}67$ a $0{,}49$.
+Para identificar la causa de la pérdida, la Figura~\ref{fig:mti} compara el MTI por octava calculado sólo con la respuesta al impulso ($\mathrm{MTI}_0$, efecto del sistema y del recinto) con el obtenido con el habla y el ruido reales (MTI). La respuesta temporal degrada poco y de forma pareja ($\mathrm{MTI}_0 \approx 0{,}55$ a $0{,}83$ entre $250~\text{Hz}$ y $8~\text{kHz}$), salvo en la grada A, donde es más baja por llegadas tardías de bocinas lejanas ($D_{50} \approx 0{,}4$ en octavas medias, frente a $0{,}5$ a $0{,}9$ en el resto). Al agregar el ruido, las octavas de $125~\text{Hz}$, $4$ y $8~\text{kHz}$ (que suman el $48~\%$ del peso del índice) caen a MTI entre $0$ y $0{,}58$ por falta de señal. El ruido es, por lo tanto, la causa dominante: lleva el STI medio de $0{,}67$ a $0{,}49$.
 
 \begin{figure}[!htb]
 \centering
 \includegraphics[width=0.85\linewidth]{Figures/mti_octavas.pdf}
-\caption{$MTI$ por octava, promedio de cada zona: sólo respuesta al impulso (izquierda) y con habla y ruido reales (derecha).}
+\caption{MTI por octava, promedio de cada zona: sólo respuesta al impulso (izquierda) y con habla y ruido reales (derecha).}
 \label{fig:mti}
 \end{figure}
 
@@ -49,7 +49,7 @@ La Figura~\ref{fig:mapa_sti} ubica el STI de cada posición sobre la planta. Los
 \begin{figure}[!htb]
 \centering
 \includegraphics[width=0.72\linewidth]{Figures/mapa_sti.pdf}
-\caption{Mapa de STI (habla y ruido entre carreras) sobre la vista en planta, interpolado por inverso de la distancia al cuadrado entre las posiciones medidas (puntos), en forma separada para las gradas y la planta. Escala divergente centrada en el valor objetivo $STI = 0{,}50$ (isolínea a trazos); la isolínea punteada marca el límite inferior $0{,}45$.}
+\caption{Mapa de STI (habla y ruido entre carreras) sobre la vista en planta, interpolado por inverso de la distancia al cuadrado entre las posiciones medidas (puntos), en forma separada para las gradas y la planta. Escala divergente centrada en el valor objetivo $\mathrm{STI} = 0{,}50$ (isolínea a trazos); la isolínea punteada marca el límite inferior $0{,}45$.}
 \label{fig:mapa_sti}
 \end{figure}
 
@@ -58,7 +58,7 @@ La Figura~\ref{fig:mapa_sti} ubica el STI de cada posición sobre la planta. Los
 
 \subsubsection{Zonas Críticas}
 
-Se toman como referencia el valor objetivo para sistemas de voz para emergencias ($STI = 0{,}50$) y el límite inferior habitual ($0{,}45$) \cite{bsen60268_16_2011}. NFPA $72$ exige, además, un STI medio $\ge 0{,}50$ con $STI \ge 0{,}45$ en el $90~\%$ de las posiciones de cada espacio \cite{nfpa72}.
+Se toman como referencia el valor objetivo para sistemas de voz para emergencias ($\mathrm{STI} = 0{,}50$) y el límite inferior habitual ($0{,}45$) \cite{bsen60268_16_2011}. NFPA $72$ exige, además, un STI medio $\ge 0{,}50$ con $\mathrm{STI} \ge 0{,}45$ en el $90~\%$ de las posiciones de cada espacio \cite{nfpa72}.
 
 \begin{itemize}
     \item \textbf{Grada A (crítica).} Tiene $9$ de $11$ posiciones bajo $0{,}45$. Suma un nivel de habla $3$ a $5~\text{dB}$ menor que las gradas B y C y llegadas tardías. En M4 y M8 el STI no superaría $0{,}50$ ni siquiera sin ruido.
@@ -89,29 +89,29 @@ El efecto de cada medida se evaluó recalculando el STI con la MTF y el ruido me
     \item \textbf{Evaluar el escenario más desfavorable.} Con ruido fluctuante, informar también el STI en los momentos de mayor actividad.
     \item \textbf{Grilla de medición.} Cubrir la zona de audiencia bajo y entre altavoces, con repeticiones en cada punto.
     \item \textbf{Calibración y verificación de la cadena.} Calibrar cada micrófono, evitar saturación y usar un barrido que cubra las siete octavas con $INR \ge 20~\text{dB}$ \cite{bsen60268_16_2011}.
-    \item \textbf{Valores mínimos recomendados.} Para sistemas de voz para emergencias: STI medio $\ge 0{,}50$ en cada espacio acústicamente distinguible, $STI \ge 0{,}45$ en al menos el $90~\%$ de las posiciones \cite{nfpa72}, y, como criterio propio de este trabajo, ninguna posición por debajo de $0{,}42$, el valor nominal de la categoría I (\textit{espacios muy difíciles}) \cite{bsen60268_16_2011}. Como complemento, $ALcons$ estimado $\le 15~\%$.
+    \item \textbf{Valores mínimos recomendados.} Para sistemas de voz para emergencias: STI medio $\ge 0{,}50$ en cada espacio acústicamente distinguible, $\mathrm{STI} \ge 0{,}45$ en al menos el $90~\%$ de las posiciones \cite{nfpa72}, y, como criterio propio de este trabajo, ninguna posición por debajo de $0{,}42$, el valor nominal de la categoría I (\textit{espacios muy difíciles}) \cite{bsen60268_16_2011}. Como complemento, ALcons estimado $\le 15~\%$.
     \item \textbf{Informar las condiciones.} Ocupación, ruido, nivel del aviso, método y edición de la norma \cite{mapp2021}.
 \end{enumerate}
 
 
-\subsection{Relación entre $\tau_e$ y la Inteligibilidad}
+\subsection{Relación entre $\tau_\mathrm{e}$ y la Inteligibilidad}
 \label{sec:taue}
 
-La duración efectiva $\tau_e$ indica durante cuánto tiempo la señal de voz se parece a sí misma desplazada en el tiempo: es el retardo en que su ACF corriente, calculada en ventanas de $2T = 0{,}5~\text{s}$, cae $10~\text{dB}$ (Sección~\ref{sec:marco_teorico}). Una vocal sostenida es casi periódica y tiene un $\tau_e$ largo, de decenas de milisegundos; una consonante o un transitorio cambia rápido y tiene un $\tau_e$ corto, de pocos milisegundos. Como $\tau_e$ varía a lo largo de la frase, se resume con su mediana, dominada por los fragmentos vocálicos, y con su percentil $10$, que representa los fragmentos más cambiantes y se toma como $(\tau_e)_{min}$ \cite{ando1998}.
+La duración efectiva $\tau_\mathrm{e}$ indica durante cuánto tiempo la señal de voz se parece a sí misma desplazada en el tiempo: es el retardo en que su ACF corriente, calculada en ventanas de $2T = 0{,}5~\text{s}$, cae $10~\text{dB}$ (Sección~\ref{sec:marco_teorico}). Una vocal sostenida es casi periódica y tiene un $\tau_\mathrm{e}$ largo, de decenas de milisegundos; una consonante o un transitorio cambia rápido y tiene un $\tau_\mathrm{e}$ corto, de pocos milisegundos. Como $\tau_\mathrm{e}$ varía a lo largo de la frase, se resume con su mediana, dominada por los fragmentos vocálicos, y con su percentil $10$, que representa los fragmentos más cambiantes y se toma como $(\tau_\mathrm{e})_\mathrm{min}$ \cite{ando1998}.
 
-Se calculó $\tau_e$ sobre la voz anecoica convolucionada con cada RIR (subsección~\ref{sec:metodologia}), sin ruido, para aislar el efecto de la respuesta temporal (y se compara con el STI sin ruido, $STI_0$), y con el ruido real de la condición de uso. La voz anecoica original tiene $(\tau_e)_{p10} = 1{,}8~\text{ms}$ y una mediana de $26{,}1~\text{ms}$.
+Se calculó $\tau_\mathrm{e}$ sobre la voz anecoica convolucionada con cada RIR (subsección~\ref{sec:metodologia}), sin ruido, para aislar el efecto de la respuesta temporal (y se compara con el STI sin ruido, $\mathrm{STI}_0$), y con el ruido real de la condición de uso. La voz anecoica original tiene $(\tau_\mathrm{e})_{p10} = 1{,}8~\text{ms}$ y una mediana de $26{,}1~\text{ms}$.
 
 
 \begin{figure}[!htb]
 \centering
 \includegraphics[width=0.85\linewidth]{Figures/taue_sti.pdf}
-\caption{$(\tau_e)_{min}$ (percentil $10$) frente al STI por posición. Izquierda: sin ruido, frente a $STI_0$. Derecha: con el ruido entre carreras, frente a $STI$. La línea de trazos es el ajuste lineal.}
+\caption{$(\tau_\mathrm{e})_\mathrm{min}$ (percentil $10$) frente al STI por posición. Izquierda: sin ruido, frente a $\mathrm{STI}_0$. Derecha: con el ruido entre carreras, frente a STI. La línea de trazos es el ajuste lineal.}
 \label{fig:taue}
 \end{figure}
 
-Se calculó la correlación de Pearson ($r$) entre cada estadístico de $\tau_e$ y el STI en las $38$ posiciones. La mediana de $\tau_e$ refleja sobre todo los fragmentos vocálicos. Sube de $26$ a $38~\text{ms}$ con la reverberación, pero no distingue posiciones mejores de peores ($r = -0{,}09$; $p = 0{,}58$), y con el ruido baja a $12~\text{ms}$, con una correlación débil ($r = 0{,}34$; $p = 0{,}038$). En cambio, $(\tau_e)_{min}$, que representa los fragmentos más cambiantes (consonantes y transitorios), se correlaciona de forma significativa con el STI (Figura~\ref{fig:taue}): sin ruido vale $2{,}8 \pm 1{,}1~\text{ms}$, con $r = 0{,}45$ ($p = 0{,}004$) frente a $STI_0$, y con ruido $1{,}1 \pm 0{,}6~\text{ms}$, con $r = 0{,}40$ ($p = 0{,}013$) frente a $STI$: una buena transmisión preserva la estructura de esos fragmentos, mientras que la reverberación y el ruido la reemplazan por energía poco correlacionada.
+Se calculó la correlación de Pearson ($r$) entre cada estadístico de $\tau_\mathrm{e}$ y el STI en las $38$ posiciones. La mediana de $\tau_\mathrm{e}$ refleja sobre todo los fragmentos vocálicos. Sube de $26$ a $38~\text{ms}$ con la reverberación, pero no distingue posiciones mejores de peores ($r = -0{,}09$; $p = 0{,}58$), y con el ruido baja a $12~\text{ms}$, con una correlación débil ($r = 0{,}34$; $p = 0{,}038$). En cambio, $(\tau_\mathrm{e})_\mathrm{min}$, que representa los fragmentos más cambiantes (consonantes y transitorios), se correlaciona de forma significativa con el STI (Figura~\ref{fig:taue}): sin ruido vale $2{,}8 \pm 1{,}1~\text{ms}$, con $r = 0{,}45$ ($p = 0{,}004$) frente a $\mathrm{STI}_0$, y con ruido $1{,}1 \pm 0{,}6~\text{ms}$, con $r = 0{,}40$ ($p = 0{,}013$) frente a STI: una buena transmisión preserva la estructura de esos fragmentos, mientras que la reverberación y el ruido la reemplazan por energía poco correlacionada.
 
-Con $r^2 \approx 0{,}2$, la relación es \textbf{significativa pero moderada} e insuficiente para usar $\tau_e$ como predictor del STI. Además, depende de decisiones de cálculo no normalizadas (intervalo $2T$, ponderación, estimador de $(\tau_e)_{min}$) y de una única señal de voz.
+Con $r^2 \approx 0{,}2$, la relación es \textbf{significativa pero moderada} e insuficiente para usar $\tau_\mathrm{e}$ como predictor del STI. Además, depende de decisiones de cálculo no normalizadas (intervalo $2T$, ponderación, estimador de $(\tau_\mathrm{e})_\mathrm{min}$) y de una única señal de voz.
 
 \subsection{Cálculo de Incertidumbre}
 \label{sec:incertidumbre}
@@ -137,7 +137,7 @@ Como el STI no es lineal en los niveles, la propagación se hizo por Monte Carlo
 \label{tab:incertidumbre}
 \begin{tabular}{l c}
 \toprule
-Contribución & $u(STI)$ (mediana) \\
+Contribución & $u(\mathrm{STI})$ (mediana) \\
 \midrule
 Repetibilidad entre tomas & $0{,}002$ \\
 Niveles de habla y ruido (tramos y calibración) & $0{,}020$ \\
