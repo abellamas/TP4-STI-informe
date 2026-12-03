@@ -2,7 +2,7 @@
 
 \subsection{Respuesta al Impulso y MTF}
 
-Con un barrido sinusoidal logarítmico, la respuesta al impulso es $h(t) = y(t) * x_{inv}(t)$, con $x_{inv}$ el filtro inverso \cite{farina2000, iso18233}. El STI representa al habla con portadoras en $7$ octavas ($125~\text{Hz}$ a $8~\text{kHz}$) moduladas con $14$ frecuencias $F$ entre $0{,}63$ y $12{,}5~\text{Hz}$ \cite{iec60268_16}. La norma admite dos métodos: el \textit{directo}, que reproduce por el sistema una señal de prueba modulada y mide la modulación recibida (STI completo o STIPA), y el \textit{indirecto}, que calcula la MTF a partir de la respuesta al impulso y agrega el ruido de forma analítica \cite{iec60268_16}. En el método indirecto, para un sistema lineal, la MTF de la octava $k$ es \cite{schroeder1981}
+Con un barrido sinusoidal logarítmico, la respuesta al impulso es $h(t) = y(t) * x_{inv}(t)$, con $x_{inv}$ el filtro inverso \cite{farina2000, iso18233}. El STI representa al habla con portadoras en $7$ octavas ($125~\text{Hz}$ a $8~\text{kHz}$) moduladas con $14$ frecuencias $F$ entre $0{,}63$ y $12{,}5~\text{Hz}$ \cite{iec60268_16}. La norma admite dos métodos, el directo, que reproduce por el sistema una señal de prueba modulada y mide la modulación recibida (STI completo o STIPA), y el indirecto, que calcula la MTF a partir de la respuesta al impulso y agrega el ruido de forma analítica \cite{iec60268_16}. En el método indirecto, para un sistema lineal, la MTF de la octava $k$ es \cite{schroeder1981}
 
 \begin{equation}
     m_k(F) = \frac{\left|\int_0^\infty h_k^2(t)\, e^{-j2\pi F t}\, dt\right|}{\int_0^\infty h_k^2(t)\, dt} \cdot \frac{1}{1 + 10^{-\mathrm{SNR}_k/10}},
@@ -11,9 +11,9 @@ Con un barrido sinusoidal logarítmico, la respuesta al impulso es $h(t) = y(t) 
 
 donde $\mathrm{SNR}_k$ surge de los niveles de habla ($L_{s,k}$) y de ruido ($L_{n,k}$) en condiciones de uso.
 
-\subsection{Correcciones Auditivas y Cálculo del STI}
+\subsection{Corrección por Enmascaramiento y Cálculo del STI}
 
-La norma reduce la MTF por el enmascaramiento de la octava inferior y por el umbral absoluto de recepción \cite{steeneken2002, bsen60268_16_2011}:
+La norma reduce la MTF por el enmascaramiento de la octava inferior y por el umbral absoluto de recepción \cite{steeneken2002, iec60268_16}:
 
 \begin{equation}
     m'_k = m_k\,\frac{I_k}{I_k + I_{k-1}\,10^{amdB/10} + 10^{ART_k/10}},
@@ -25,7 +25,7 @@ con $I_k = I_{s,k} + I_{n,k}$, $amdB = 0{,}5\,L - 65$ ($L < 63~\text{dB}$), $1{,
     \mathrm{TI} = \frac{10\log_{10}\!\left(\frac{m'}{1-m'}\right) + 15}{30}, \qquad \mathrm{STI} = \sum_{k=1}^{7}\alpha_k\, \mathrm{MTI}_k - \sum_{k=1}^{6}\beta_k\sqrt{\mathrm{MTI}_k\, \mathrm{MTI}_{k+1}},
 \end{equation}
 
-donde el argumento del logaritmo se recorta a $\pm 15~\text{dB}$, $\mathrm{MTI}_k$ es el promedio de los $14$ valores de TI de la octava, $\alpha_k = \{0{,}085;\ 0{,}127;\ 0{,}230;\ 0{,}233;\ 0{,}309;\ 0{,}224;\ 0{,}173\}$ y $\beta_k = \{0{,}085;\ 0{,}078;\ 0{,}065;\ 0{,}011;\ 0{,}047;\ 0{,}095\}$ \cite{bsen60268_16_2011}. En el Anexo~G, la categoría I ($0{,}42$) corresponde a espacios muy difíciles \cite{bsen60268_16_2011}.
+donde el argumento del logaritmo se recorta a $\pm 15~\text{dB}$, $\mathrm{MTI}_k$ es el promedio de los $14$ valores de TI de la octava, $\alpha_k = \{0{,}085;\ 0{,}127;\ 0{,}230;\ 0{,}233;\ 0{,}309;\ 0{,}224;\ 0{,}173\}$ y $\beta_k = \{0{,}085;\ 0{,}078;\ 0{,}065;\ 0{,}011;\ 0{,}047;\ 0{,}095\}$ \cite{iec60268_16}. En el Anexo~G, la categoría I ($0{,}42$) corresponde a espacios muy difíciles \cite{iec60268_16}.
 
 \subsection{ALcons, $D_{50}$ y $\tau_\mathrm{e}$}
 
@@ -36,4 +36,5 @@ El ALcons se estima a partir del STI con la relación empírica de Farina \cite{
     \label{eq:alcons}
 \end{equation}
 
-Como complemento se calculan EDT y $D_{50}$ según ISO $3382$-$1$ \cite{iso3382_1}, con la integral de Schroeder \cite{schroeder1965new} truncada en el punto de Lundeby \cite{lundeby1995uncertainties}. La duración efectiva $\tau_\mathrm{e}$ es el retardo en que la envolvente de la ACF corriente normalizada $\phi_p(\tau)$, calculada con un intervalo de integración $2T$, cae $10~\text{dB}$, obtenido por extrapolación lineal del tramo de $0$ a $-5~\text{dB}$ \cite{ando1998}. Su mínimo, $(\tau_\mathrm{e})_\mathrm{min}$, corresponde al fragmento más cambiante de la señal. La incertidumbre se evalúa según la GUM \cite{jcgm100}.
+\todo{EDT y demas no sé si lo usamos.}
+Como complemento se calculan EDT y $D_{50}$ según ISO $3382$-$1$ \cite{iso3382_1}, con la integral de Schroeder \cite{schroeder1965new} truncada en el punto de Lundeby \cite{lundeby1995uncertainties}. La duración efectiva $\tau_\mathrm{e}$ es el retardo en que la envolvente de la ACF corriente normalizada $\phi_p(\tau)$, calculada con un intervalo de integración $2T$, cae $10~\text{dB}$, obtenido por extrapolación lineal del tramo de $0$ a $-5~\text{dB}$ \cite{ando1998}. \todo{la consigna pide tau_emin??} Su mínimo, $(\tau_\mathrm{e})_\mathrm{min}$, corresponde al fragmento más cambiante de la señal. \todo{Me parece muy al pedo lo de la aclaracion de la GUM} La incertidumbre se evalúa según la GUM \cite{jcgm100}.

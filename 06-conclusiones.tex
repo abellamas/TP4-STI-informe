@@ -1,15 +1,14 @@
 \section{Conclusiones}
 
-\begin{itemize}
-    \item En condiciones de uso, con el habla y el ruido reales entre carreras, el STI medio del lugar es $0{,}49$ ($U \approx 0{,}06$; $\mathrm{ALcons} \approx 12~\%$). Sólo el $68~\%$ de las posiciones alcanza $0{,}45$, por lo que la zona de audiencia no cumple el criterio de NFPA $72$. Tras la llegada de una carrera, el STI medio cae a $0{,}42$.
-    \item La causa dominante es la relación señal-ruido en los extremos de la banda vocal: el habla del sistema no es detectable en $125~\text{Hz}$ y es muy débil por encima de $2~\text{kHz}$. Sin ruido, el sistema alcanzaría $0{,}67$.
-    \item La grada A es la zona crítica ($0{,}41$): a su menor nivel de habla se suman llegadas tardías de bocinas lejanas. La planta ($0{,}50$) está limitada sólo por el nivel. Las gradas B ($0{,}52$) y C ($0{,}59$) cumplen.
-    \item Aumentar el nivel de emergencia entre $3$ y $6~\text{dB}$ y realzar los agudos llevaría la mayoría de las posiciones por encima de $0{,}45$. En la grada A se requiere, además, redistribuir y alinear temporalmente las bocinas.
-    \item $(\tau_\mathrm{e})_\mathrm{min}$ se correlaciona de forma significativa pero moderada con el STI ($r \approx 0{,}4$); no alcanza para usarlo como predictor.
-\end{itemize}
+En condiciones de uso, con la voz del relator y el ruido de fondo registrados durante una carrera, el STI masculino medio de la zona de audiencia es de $0{,}57$, con una incertidumbre expandida típica de $0{,}03$, con un ALcons medio de $8{,}5~\%$. El $92~\%$ de las posiciones alcanza un STI de $0{,}45$, por lo que el conjunto cumple en forma ajustada el criterio de la norma ISO 7240-19. Los sectores B y C y la planta cumplen con mas amplitud este criterio, mientras que el sector A constituye la zona crítica, con una media de $0{,}499$ y tres de sus once posiciones por debajo de $0{,}45$, aunque ese incumplimiento se encuentra dentro de la incertidumbre de medición.
+
+La causa dominante de la pérdida de inteligibilidad es la baja relación señal a ruido en los extremos de la banda vocal, en particular en $125~\text{Hz}$, que las bocinas no reproducen de manera eficiente, y en $8~\text{kHz}$, ya que sin ruido el STI medio ascendería a $0{,}65$ y el sector A cumpliría el criterio. A ello se suma en el sector A una respuesta temporal más degradada que en el resto de la zona. Un aumento parejo del nivel de los avisos aporta mejoras reducidas, mientras que una ecualización del canal de emergencia con realce en $2$, $4$ y $8~\text{kHz}$ permitiría que todos los sectores cumplan.
+
+La mediana de la duración efectiva $\tau_\mathrm{e}$ de la voz convolucionada con las respuestas al impulso medidas presenta una correlación negativa fuerte con el STI con ruido, con $r = -0{,}78$, de modo que las posiciones con señal más prolongada en el tiempo son las de menor inteligibilidad. Esta relación permite emplear $\tau_\mathrm{e}$ como indicador complementario del efecto del canal sobre el habla, aunque depende de la señal de voz y de los parámetros de cálculo de la ACF, tales como la ventana.
 
 \subsection{Pregunta de Investigación Propuesta}
 
-\textit{¿Cuánto se reduce el STI de un aviso de emergencia en las gradas del hipódromo durante los segundos posteriores a la llegada de una carrera, y cuántos decibeles de aumento automático de nivel harían falta para compensarlo?}
+\todo{esta pregunta me parece una verga...}
+¿Cuánto se reduce el STI de un aviso de emergencia en las gradas del hipódromo durante los segundos posteriores a la llegada de una carrera, y qué aumento automático de nivel haría falta para compensarlo?
 
-No tiene respuesta directa en la bibliografía, porque IEC $60268$-$16$ no cubre el ruido fluctuante \cite{iec60268_16}. Puede investigarse con un micrófono calibrado registrando varias jornadas (ruido en función del tiempo respecto de cada llegada), las RIR ya medidas y el procesamiento de este trabajo.
+La pregunta no tiene respuesta directa en la bibliografía, dado que la norma IEC 60268-16 no contempla el ruido fluctuante \cite{iec60268_16}. Puede investigarse registrando con un equipo calibrado el ruido de fondo de varias jornadas en función del tiempo respecto de cada llegada y combinándolo con las respuestas al impulso ya medidas y con el procesamiento de este trabajo.
