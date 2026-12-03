@@ -1,11 +1,12 @@
-\section{Análisis y presentación de resultados}
-\label{sec:resultados}
+\section{\label{sec:resultados}Resultados y Análisis}
 
-\subsection{Niveles de ruido de fondo}
+\subsection{Niveles y STI}
+
+\subsubsection{Niveles de Ruido de Fondo}
 
 Con el predio sin actividad (jornada 1), el ruido de fondo resultó de $L_{Aeq} = 54{,}7 \pm 0{,}8~\text{dBA}$ en las gradas y de $57{,}0 \pm 1{,}2~\text{dBA}$ en la planta (media $\pm$ desvío entre los $11$ micrófonos). Es decir, es espacialmente homogéneo. En la jornada de carreras, el ruido entre carreras fue de $L_{Aeq} = 58{,}5 \pm 3{,}6~\text{dBA}$ (desvío entre tramos) y subió a $63{,}1~\text{dBA}$ tras la llegada, por la reacción del público. En todos los casos el espectro está dominado por las bajas frecuencias: en la octava de $125~\text{Hz}$ el ruido supera los $60~\text{dB}$. Para el cálculo del STI se usa el ruido medido en uso (jornada 2), que es el que enfrentaría un aviso de emergencia.
 
-\subsection{Niveles de señal (habla del sistema)}
+\subsubsection{Niveles de Señal}
 
 La Figura~\ref{fig:rf_timeline} muestra el registro de la jornada de carreras con los tramos utilizados, y la Figura~\ref{fig:habla_ruido} compara por octava el habla del sistema con el ruido entre carreras. El habla se concentra en $500~\text{Hz}$ y $1~\text{kHz}$, donde supera al ruido en unos $15~\text{dB}$. Hacia los extremos la relación cae con rapidez: es de $1{,}8~\text{dB}$ en $4~\text{kHz}$, es negativa en $8~\text{kHz}$ y en $125~\text{Hz}$ el habla no es detectable. El nivel global de habla en las gradas es de unos $72~\text{dBA}$. Trasladado a cada posición, varía según la zona entre $67{,}1~\text{dBA}$ (planta) y $74{,}1~\text{dBA}$ (grada C) (Figura~\ref{fig:sti_zonas}).
 
@@ -23,7 +24,7 @@ La Figura~\ref{fig:rf_timeline} muestra el registro de la jornada de carreras co
 \label{fig:habla_ruido}
 \end{figure}
 
-\subsection{STI y $ALcons$}
+\subsubsection{STI y $ALcons$}
 
 La Figura~\ref{fig:sti_zonas} presenta el STI de cada posición por zona, junto con el resumen de cada una. Los valores individuales, con su incertidumbre, se listan en el Anexo~A. Con el habla y el ruido entre carreras, el STI medio del lugar es $0{,}49 \pm 0{,}08$ (desvío entre posiciones), con valores entre $0{,}32$ y $0{,}64$. El $68~\%$ de las posiciones alcanza $STI \ge 0{,}45$ y el $53~\%$ alcanza $0{,}50$. La grada A es la zona más desfavorable ($0{,}41$; $ALcons = 18{,}5~\%$) y la grada C la más favorable ($0{,}59$; $7{,}1~\%$). Con el ruido tras la llegada, el STI medio baja a $0{,}42$.
 
@@ -52,10 +53,10 @@ La Figura~\ref{fig:mapa_sti} ubica el STI de cada posición sobre la planta. Los
 \label{fig:mapa_sti}
 \end{figure}
 
-\section{Identificación de zonas críticas y soluciones recomendadas}
+\subsection{Zonas Críticas y Soluciones Recomendadas}
 \label{sec:zonas}
 
-\subsection{Zonas críticas}
+\subsubsection{Zonas Críticas}
 
 Se toman como referencia el valor objetivo para sistemas de voz para emergencias ($STI = 0{,}50$) y el límite inferior habitual ($0{,}45$) \cite{bsen60268_16_2011}. NFPA $72$ exige, además, un STI medio $\ge 0{,}50$ con $STI \ge 0{,}45$ en el $90~\%$ de las posiciones de cada espacio \cite{nfpa72}.
 
@@ -68,7 +69,7 @@ Se toman como referencia el valor objetivo para sistemas de voz para emergencias
 
 Con el criterio de NFPA $72$, la zona de audiencia completa no cumple (media $0{,}49$; $68~\%$ de posiciones $\ge 0{,}45$). Por zona, cumplen la grada C y, en forma ajustada, la B ($91~\%$); no cumplen la planta ($82~\%$) ni la grada A.
 
-\subsection{Soluciones recomendadas}
+\subsubsection{Soluciones Recomendadas}
 
 El efecto de cada medida se evaluó recalculando el STI con la MTF y el ruido medidos y con el nivel de habla modificado:
 
@@ -81,7 +82,7 @@ El efecto de cada medida se evaluó recalculando el STI con la MTF y el ruido me
 \end{enumerate}
 
 
-\subsection{Recomendaciones para la evaluación de la inteligibilidad en este tipo de espacios}
+\subsubsection{Recomendaciones para la Evaluación de la Inteligibilidad en este Tipo de Espacios}
 
 \begin{enumerate}
     \item \textbf{Medir en condiciones de uso o corregir con datos de uso.} Una medición con el predio vacío sobreestima la inteligibilidad (aquí, $0{,}67$ frente a $0{,}49$). Con el método indirecto, conviene registrar el ruido y los avisos reales con micrófono calibrado (IEC $60268$-$16$, Anexo M \cite{iec60268_16}).
@@ -93,12 +94,12 @@ El efecto de cada medida se evaluó recalculando el STI con la MTF y el ruido me
 \end{enumerate}
 
 
-\section{Relación entre $\tau_e$ y la inteligibilidad de la palabra}
+\subsection{Relación entre $\tau_e$ y la Inteligibilidad}
 \label{sec:taue}
 
 La duración efectiva $\tau_e$ indica durante cuánto tiempo la señal de voz se parece a sí misma desplazada en el tiempo: es el retardo en que su ACF corriente, calculada en ventanas de $2T = 0{,}5~\text{s}$, cae $10~\text{dB}$ (Sección~\ref{sec:marco_teorico}). Una vocal sostenida es casi periódica y tiene un $\tau_e$ largo, de decenas de milisegundos; una consonante o un transitorio cambia rápido y tiene un $\tau_e$ corto, de pocos milisegundos. Como $\tau_e$ varía a lo largo de la frase, se resume con su mediana, dominada por los fragmentos vocálicos, y con su percentil $10$, que representa los fragmentos más cambiantes y se toma como $(\tau_e)_{min}$ \cite{ando1998}.
 
-Se calculó $\tau_e$ sobre la voz anecoica convolucionada con cada RIR (Sección~\ref{sec:metodologia}), sin ruido, para aislar el efecto de la respuesta temporal (y se compara con el STI sin ruido, $STI_0$), y con el ruido real de la condición de uso. La voz anecoica original tiene $(\tau_e)_{p10} = 1{,}8~\text{ms}$ y una mediana de $26{,}1~\text{ms}$.
+Se calculó $\tau_e$ sobre la voz anecoica convolucionada con cada RIR (subsección~\ref{sec:metodologia}), sin ruido, para aislar el efecto de la respuesta temporal (y se compara con el STI sin ruido, $STI_0$), y con el ruido real de la condición de uso. La voz anecoica original tiene $(\tau_e)_{p10} = 1{,}8~\text{ms}$ y una mediana de $26{,}1~\text{ms}$.
 
 
 \begin{figure}[!htb]
@@ -112,7 +113,7 @@ Se calculó la correlación de Pearson ($r$) entre cada estadístico de $\tau_e$
 
 Con $r^2 \approx 0{,}2$, la relación es \textbf{significativa pero moderada} e insuficiente para usar $\tau_e$ como predictor del STI. Además, depende de decisiones de cálculo no normalizadas (intervalo $2T$, ponderación, estimador de $(\tau_e)_{min}$) y de una única señal de voz.
 
-\section{Cálculo de incertidumbre}
+\subsection{Cálculo de Incertidumbre}
 \label{sec:incertidumbre}
 
 La incertidumbre del STI en cada posición se evaluó según la GUM \cite{jcgm100}, con las siguientes fuentes:
