@@ -1,0 +1,51 @@
+\clearpage
+\section{Anexo D: Posiciones y niveles medidos}
+
+\setcounter{table}{0}
+\renewcommand{\thetable}{D.\arabic{table}}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{D.\arabic{figure}}
+
+En la Tabla \ref{tab:posiciones-mics} se reúne la posición de cada micrófono en los tres sectores de la grada y en la planta. La distancia $x$ se mide desde el borde derecho de la tribuna, mientras que la fila indica el escalón de la grada, contado desde su pie, donde se ubicó el micrófono. En la planta se indica en su lugar la distancia $y$ al pie de la grada.
+
+\input{tablas/posiciones_mics}
+
+En la Tabla \ref{tab:niveles-mics} se presenta el nivel de cada posición, donde el $L_{eq}$ surge del promedio energético de las tomas realizadas en ella. Todos los niveles de este anexo corresponden a la suma de las bandas de octava de 125 Hz a 8 kHz. Asimismo, el desvío estándar $\sigma$ muestra la dispersión entre tomas de una misma posición, y la fila Global da el promedio energético de las posiciones de cada sector, con su $\sigma$ como dispersión entre posiciones.
+
+\input{tablas/niveles_mics}
+
+En la Tabla \ref{tab:ruido-mics} se presenta el nivel de ruido de fondo del día uno en cada posición, a partir de una única grabación por micrófono en las gradas, común a los sectores A, B y C, y otra en la planta, por lo que no se informa dispersión entre tomas. A su vez, en la Tabla \ref{tab:snr-mics} se muestra la relación señal-ruido resultante de restar este nivel al de la señal del barrido.
+
+\input{tablas/ruido_mics}
+
+\input{tablas/snr_mics}
+
+En la Tabla \ref{tab:dia2} se reúnen los niveles de señal y de ruido de fondo de la carrera del día dos en cada sector, medidos con un equipo que recorrió la zona y no en posiciones fijas. La señal es la voz del relator. En las gradas se registró la carrera uno, con el sonómetro en el sector A y con el micrófono ECM8000 en los sectores B y C, mientras que en la planta ambos equipos recorrieron la carrera dos. Cada valor corresponde al promedio de un recorrido por el sector, y el ajuste por posición se toma respecto del promedio de las posiciones del sector. En la planta se informa además el promedio energético de los dos equipos, que es el valor que se usa en el cálculo.
+
+\input{tablas/dia2_senal_ruido}
+
+En la Figura \ref{fig:espectro-sectores} se presenta el espectro en bandas de octava, de 125 Hz a 8 kHz, de la señal del barrido del día uno en cada sector. Los valores se agrupan por sector, con una barra por octava que corresponde a la media energética de los niveles de las posiciones del sector, mientras que la barra de error representa el desvío estándar entre esas posiciones, que se adopta como incertidumbre y da cuenta de la dispersión espacial del campo sonoro.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{Figures/espectro_octavas_dia1.pdf}
+\caption{Espectro en bandas de octava del barrido del día uno por sector, como media energética de las posiciones con su desvío estándar como barra de error.}
+\label{fig:espectro-sectores}
+\end{figure}
+
+En la Figura \ref{fig:espectro-dia2} se muestra el espectro en bandas de octava, de 125 Hz a 8 kHz, de la señal del relator y del ruido de fondo durante la carrera del día dos. Los valores se agrupan por sector y equipo, con una barra por octava que corresponde al promedio del recorrido. Ambos gráficos comparten el mismo eje vertical.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[b]{0.49\linewidth}
+\includegraphics[width=\linewidth]{Figures/espectro_octavas_dia2_senal.pdf}
+\caption{Señal del relator.}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.49\linewidth}
+\includegraphics[width=\linewidth]{Figures/espectro_octavas_dia2_fondo.pdf}
+\caption{Ruido de fondo.}
+\end{subfigure}
+\caption{Espectro en bandas de octava del día dos, expresado como nivel continuo equivalente en dB SPL. En (a) se muestra la señal del relator y en (b) el ruido de fondo, con el nivel de cada octava como promedio del recorrido en cada sector y equipo.}
+\label{fig:espectro-dia2}
+\end{figure}

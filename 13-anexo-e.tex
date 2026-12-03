@@ -1,0 +1,36 @@
+\clearpage
+\section{Anexo E: Validación del software de cálculo}
+
+\setcounter{table}{0}
+\renewcommand{\thetable}{E.\arabic{table}}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{E.\arabic{figure}}
+
+Para verificar el software propio de cálculo, se validó el cálculo del índice de transmisión del habla a partir de las respuestas al impulso medidas, que sigue la norma IEC 60268-16 e incluye el enmascaramiento y el umbral de audición, contra EASERA como software comercial de referencia. La comparación se realizó en doce posiciones, tres por cada sector incluido el frontal, siempre con la toma uno. Estas posiciones se eligieron de modo que cubrieran el rango de STI de cada sector, y en ambos programas se ingresaron los mismos niveles de señal y de ruido para que las diferencias dependieran solo del cálculo.
+
+En la Figura \ref{fig:validacion-easera} se compara el resultado de la interfaz propia con el de EASERA. El STI masculino presenta una diferencia media de $-0{,}004$ y una diferencia máxima en valor absoluto de $0{,}017$, mientras que el STI femenino arroja una media de $-0{,}003$ y un máximo de $0{,}015$. Las diferencias medias prácticamente nulas indican que no existe un sesgo sistemático entre ambos programas, y las diferencias máximas representan menos del 3~\% del valor del índice en todo el rango evaluado.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}[b]{0.49\linewidth}
+\includegraphics[width=\linewidth]{Figures/validacion_easera_actual_male.pdf}
+\caption{STI masculino.}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.49\linewidth}
+\includegraphics[width=\linewidth]{Figures/validacion_easera_actual_female.pdf}
+\caption{STI femenino.}
+\end{subfigure}
+
+\vspace{0.3cm}
+\begin{subfigure}[b]{0.49\linewidth}
+\includegraphics[width=\linewidth]{Figures/validacion_easera_actual_mti.pdf}
+\caption{MTI por banda de octava.}
+\end{subfigure}
+\caption{Comparación entre los resultados de la interfaz propia y los de EASERA en las doce posiciones. Se muestran el STI masculino, el STI femenino y el MTI por banda de octava, con la recta de igualdad.}
+\label{fig:validacion-easera}
+\end{figure}
+
+Respecto al MTI por banda, de 500 Hz a 8 kHz las diferencias no superan $0{,}04$. Las mayores, de hasta $0{,}15$, aparecen en las bandas de 125 y 250 Hz en posiciones con relación señal-ruido negativa, donde pequeñas diferencias de implementación pesan mucho sobre el resultado. Dado que estas bandas tienen un peso bajo en el índice, tales diferencias no afectan el valor final de STI.
+
+En consecuencia, la interfaz propia reproduce los resultados de EASERA sin diferencias significativas, por lo que se considera validada para el cálculo del STI de este informe.

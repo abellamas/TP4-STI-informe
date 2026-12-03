@@ -143,6 +143,9 @@ Fausto Piloni
 }
 
 
+% Para compilar solo algunas secciones, dejar sus nombres en \includeonly. Comentar la linea para el informe completo.
+%\includeonly{01-introduccion}
+
 \begin{document}
 
 \maketitle
@@ -165,16 +168,18 @@ Fausto Piloni
 \input{05-resultados-y-analisis}
 \input{06-conclusiones}
 \newpage
-\input{07-preguntas}
+\include{07-preguntas}
 
 \newpage
 \printbibliography
 
 \newpage
 \appendix
-\input{09-anexo-a}
-\input{10-anexo-b}
-\input{11-anexo-c}
+\include{09-anexo-a}
+\include{10-anexo-b}
+\include{11-anexo-c}
+\include{12-anexo-d}
+\include{13-anexo-e}
 
 \end{sloppypar}
 
