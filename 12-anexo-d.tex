@@ -1,10 +1,10 @@
 \clearpage
-\section{Anexo C: Resultados específicos}
+\section{Anexo B: Resultados específicos}
 
 \setcounter{table}{0}
-\renewcommand{\thetable}{C.\arabic{table}}
+\renewcommand{\thetable}{B.\arabic{table}}
 \setcounter{figure}{0}
-\renewcommand{\thefigure}{C.\arabic{figure}}
+\renewcommand{\thefigure}{B.\arabic{figure}}
 
 En la Tabla \ref{tab:posiciones-mics} se reúne la posición de cada micrófono en los tres sectores de la grada y en la planta. La distancia $x$ se mide desde el borde derecho de la tribuna, mientras que la fila indica el escalón de la grada, contado desde su pie, donde se ubicó el micrófono. En la planta se indica en su lugar la distancia $y$ al pie de la grada.
 
@@ -14,13 +14,11 @@ En la Tabla \ref{tab:niveles-mics} se presenta el nivel de cada posición, donde
 
 \input{tablas/niveles_mics}
 
-En la Tabla \ref{tab:ruido-mics} se presenta el nivel de ruido de fondo del día uno en cada posición, a partir de una única grabación por micrófono en las gradas, común a los sectores A, B y C, y otra en la planta, por lo que no se informa dispersión entre tomas. A su vez, en la Tabla \ref{tab:snr-mics} se muestra la relación señal-ruido resultante de restar este nivel al de la señal del barrido.
+En la Tabla \ref{tab:ruido-snr-mics} se presenta el nivel de ruido de fondo de la jornada 1 en cada posición, a partir de una única grabación por micrófono en las gradas, común a los sectores A, B y C, y otra en la planta, junto con la relación señal a ruido que resulta de restar este nivel al de la señal del barrido. El desvío del ruido entre posiciones es de $1{,}1~\text{dB}$ en las gradas y de $2{,}1~\text{dB}$ en la planta.
 
-\input{tablas/ruido_mics}
+\input{tablas/ruido_snr_mics}
 
-\input{tablas/snr_mics}
-
-En la Tabla \ref{tab:dia2} se reúnen los niveles de señal y de ruido de fondo de la carrera del día dos en cada sector, medidos con un equipo que recorrió la zona y no en posiciones fijas. La señal es la voz del relator. En las gradas se registró la carrera uno, con el sonómetro en el sector A y con el micrófono ECM8000 en los sectores B y C, mientras que en la planta ambos equipos recorrieron la carrera dos. Cada valor corresponde al promedio de un recorrido por el sector, y el ajuste por posición se toma respecto del promedio de las posiciones del sector. En la planta se informa además el promedio energético de los dos equipos, que es el valor que se usa en el cálculo.
+En la Tabla \ref{tab:dia2} se reúnen los niveles de señal y de ruido de fondo de la carrera de la jornada 2 en cada sector, medidos con un equipo que recorrió la zona y no en posiciones fijas. La señal es la voz del relator. En las gradas se registró la primera carrera, con el sonómetro en el sector A y con el micrófono ECM8000 en los sectores B y C, mientras que en la planta ambos equipos recorrieron la segunda carrera. Cada valor corresponde al promedio de un recorrido por el sector, y el ajuste por posición se toma respecto del promedio de las posiciones del sector. En la planta se informa además el promedio energético de los dos equipos, que es el valor que se usa en el cálculo.
 
 \input{tablas/dia2_senal_ruido}
 
@@ -28,28 +26,21 @@ En la Tabla \ref{tab:sti-posiciones} se presenta el STI de cada posición como p
 
 \input{tablas/sti_posiciones}
 
-En la Figura \ref{fig:espectro-sectores} se presenta el espectro en bandas de octava, de 125 Hz a 8 kHz, de la señal del barrido del día uno en cada sector. Los valores se agrupan por sector, con una barra por octava que corresponde a la media energética de los niveles de las posiciones del sector, mientras que la barra de error representa el desvío estándar entre esas posiciones, que se adopta como incertidumbre y da cuenta de la dispersión espacial del campo sonoro.
+En la Figura \ref{fig:espectro-sectores} se presenta el espectro en bandas de octava, de 125 Hz a 8 kHz, de la señal del barrido de la jornada 1 en cada sector. Los valores se agrupan por sector, con una barra por octava que corresponde a la media energética de los niveles de las posiciones del sector, mientras que la barra de error representa el desvío estándar entre esas posiciones.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\linewidth]{Figures/espectro_octavas_dia1.pdf}
-\caption{Espectro en bandas de octava del barrido del día uno por sector, como media energética de las posiciones con su desvío estándar como barra de error.}
+\caption{Espectro en bandas de octava del barrido de la jornada 1 por sector, como media energética de las posiciones con su desvío estándar como barra de error.}
 \label{fig:espectro-sectores}
 \end{figure}
 
-En la Figura \ref{fig:espectro-dia2} se muestra el espectro en bandas de octava, de 125 Hz a 8 kHz, de la señal del relator y del ruido de fondo durante la carrera del día dos. Los valores se agrupan por sector y equipo, con una barra por octava que corresponde al promedio del recorrido. Ambos gráficos comparten el mismo eje vertical.
+En la Figura~\ref{fig:mapa-niveles-global} se presenta la distribución espacial del nivel global del barrido de la jornada 1, interpolado entre las posiciones medidas. Los niveles más altos se ubican en los sectores B y C, dentro de la zona de radiación directa de las bocinas, y disminuyen hacia el sector A, que no cuenta con una bocina próxima, y en la planta a medida que aumenta la distancia a la tribuna. En el sector A la menor cobertura coincide con los menores valores de STI, mientras que en la planta el menor nivel no se traduce en un STI bajo.
 
-\begin{figure}[H]
+\begin{figure}[htbp]
 \centering
-\begin{subfigure}[b]{0.49\linewidth}
-\includegraphics[width=\linewidth]{Figures/espectro_octavas_dia2_senal.pdf}
-\caption{Señal del relator.}
-\end{subfigure}
-\hfill
-\begin{subfigure}[b]{0.49\linewidth}
-\includegraphics[width=\linewidth]{Figures/espectro_octavas_dia2_fondo.pdf}
-\caption{Ruido de fondo.}
-\end{subfigure}
-\caption{Espectro en bandas de octava del día dos, expresado como nivel continuo equivalente en dB SPL. En (a) se muestra la señal del relator y en (b) el ruido de fondo, con el nivel de cada octava como promedio del recorrido en cada sector y equipo.}
-\label{fig:espectro-dia2}
+\includegraphics[width=\linewidth,height=0.82\textheight,keepaspectratio]{Figures/mapa_niveles_global_v2.pdf}
+\caption{Mapa del nivel global del barrido de la jornada 1, como suma de las octavas de 125~Hz a 8~kHz.}
+\label{fig:mapa-niveles-global}
 \end{figure}
+

@@ -1,3 +1,3 @@
-\section{Anexo A: Código de procesamiento}
+\section{\label{sec:anexo_codigo}Anexo A: Código de procesamiento}
 
 El cálculo del STI se llevó a cabo con un programa propio desarrollado en Python con interfaz gráfica, que obtiene las respuestas al impulso, calibra los registros, calcula los niveles por octava y el STI con las correcciones auditivas de la norma IEC 60268-16 y exporta los resultados por sector \cite{lamas_ir_analyzer}. La duración efectiva $\tau_\mathrm{e}$ se calculó con el paquete de análisis de la ACF del mismo autor \cite{lamas_acf_iacf}. El procesamiento por lotes, los mapas, los escenarios de mejora, el análisis de $\tau_\mathrm{e}$ y la incertidumbre se implementaron en los scripts \texttt{sti\_lote.py}, \texttt{niveles\_dia2.py}, \texttt{mapa\_sti.py}, \texttt{escenarios\_mejora.py}, \texttt{taue\_ACF.py} e \texttt{incertidumbre\_sti.py}, que se entregan junto con este informe.

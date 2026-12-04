@@ -8,6 +8,17 @@
 \usepackage{color}
 \usepackage{times}
 \usepackage{float}
+\usepackage[section]{placeins}
+% Paginas de solo figuras: apiladas arriba con separacion normal
+\makeatletter
+\setlength\@fptop{0pt}
+\setlength\@fpsep{14pt}
+\setlength\@fpbot{0pt plus 1fil}
+\makeatother
+% Figuras grandes arriba con texto debajo, en vez de una pagina sola
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
 \usepackage{etoolbox}
 \usepackage{fancyhdr}
 \usepackage{amsmath}
@@ -43,7 +54,7 @@
 \setlist{nolistsep}
 % marcador de datos pendientes (eliminar antes de entregar)
 \newcommand{\pendiente}[1]{\par\noindent\textcolor{red}{\textbf{[PENDIENTE:} #1\textbf{]}}\par}
-\usepackage[sorting=none,backend=biber, style=numeric-comp, maxnames=4]{biblatex}
+\usepackage[sorting=none,backend=biber, style=numeric-comp, maxnames=4, giveninits=true]{biblatex}
 %\usepackage[sorting=none,backend=biber, style=apa]{biblatex}
 \addbibresource{Referencias.bib}
 \DeclareNameAlias{author}{family-given}
@@ -154,7 +165,7 @@ Fausto Piloni
 \renewcommand{\abstractname}{}
 \begin{abstract}
 \noindent
-\textit{Resumen - Se evaluó la inteligibilidad del sistema de avisos de emergencia de las gradas del Hipódromo Argentino de Palermo. Se midieron $168$ respuestas al impulso en $38$ posiciones con barridos emitidos por las bocinas del sistema, y se registraron con micrófono calibrado el habla del sistema y el ruido durante una jornada de carreras. El STI se calculó por el método indirecto de IEC $60268$-$16$:$2020$ y el $ALcons$ con la relación empírica de Farina. Con el habla y el ruido reales, el STI medio es $0{,}49$ ($ALcons \approx 12~\%$) y sólo el $68~\%$ de las posiciones supera $0{,}45$. La grada A es la zona crítica ($STI = 0{,}41$). La principal limitación es la relación señal-ruido en las octavas extremas. Se encontró una correlación moderada ($r \approx 0{,}4$) entre $(\tau_e)_{min}$ y el STI, y se proponen soluciones y recomendaciones de evaluación.}
+\textit{Resumen - Se evaluó la inteligibilidad del sistema de avisos de emergencia de un sector de la Tribuna Paddock del Hipódromo Argentino de Palermo. Se midieron $168$ respuestas al impulso en $38$ posiciones con barridos emitidos por las bocinas del sistema y se registraron la voz del relator y el ruido de fondo durante una jornada de carreras. El STI revisado se calculó por el método indirecto de la norma IEC 60268-16 y se evaluó con el criterio de la norma ISO 7240-19. En condiciones de uso, el STI medio es de $0{,}57$ y el $92~\%$ de las posiciones alcanza $0{,}45$, por lo que el conjunto cumple en forma ajustada, mientras que el sector A, con una media de $0{,}499$ y sin una bocina próxima, constituye la zona crítica. La principal limitación es la baja relación señal a ruido en las octavas extremas, que las bocinas no reproducen de manera eficiente, a lo que se suma una distorsión armónica apreciable por debajo de $1~\text{kHz}$, por lo que se recomienda reemplazar las bocinas y revisar la cobertura. La mediana de la duración efectiva $\tau_\mathrm{e}$ de la función de autocorrelación presenta una correlación negativa fuerte con el STI, con $r = -0{,}78$.}
 
 \vspace{0.5cm}
 \noindent \textit{Palabras Clave: Inteligibilidad de la palabra, STI, ALcons, Sistemas de voz para emergencias, Respuesta al impulso, Duración efectiva de la autocorrelación.}
@@ -176,7 +187,6 @@ Fausto Piloni
 
 \newpage
 \appendix
-\include{10-anexo-b}
 \include{11-anexo-c}
 \include{12-anexo-d}
 \include{13-anexo-e}

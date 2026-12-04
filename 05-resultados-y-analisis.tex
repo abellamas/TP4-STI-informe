@@ -1,90 +1,99 @@
 \section{\label{sec:resultados}Resultados y Análisis}
 
+\FloatBarrier
 \subsection{Niveles y STI}
 
+\FloatBarrier
 \subsubsection{Niveles de Señal y de Ruido de Fondo}
+\label{sec:niveles}
 
-Con el predio sin actividad, durante la jornada 1, el ruido de fondo resultó de $62{,}4 \pm 1{,}1~\text{dB}$ en las gradas y de $64{,}4 \pm 2{,}1~\text{dB}$ en la planta, como media y desvío entre posiciones de la suma de las octavas de $125~\text{Hz}$ a $8~\text{kHz}$, por lo que puede considerarse espacialmente homogéneo. Durante la carrera de la jornada 2, el ruido de fondo alcanzó $69{,}3~\text{dB}$ en el sector A, $69{,}5~\text{dB}$ en los sectores B y C y $66{,}2~\text{dB}$ en la planta, mientras que la voz del relator emitida por el sistema registró $80{,}3$, $82{,}7$ y $78{,}6~\text{dB}$, respectivamente, según se detalla en la Tabla~\ref{tab:dia2} del Anexo~C. Los niveles de la jornada 2 son los que se emplean en el cálculo del STI con ruido, ya que representan la condición que enfrentaría un aviso de emergencia.
+Con el predio sin actividad, durante la jornada 1, el ruido de fondo resultó de $62{,}4 \pm 1{,}1~\text{dB}$ en las gradas y de $64{,}4 \pm 2{,}1~\text{dB}$ en la planta, como media y desvío entre posiciones de la suma de las octavas de $125~\text{Hz}$ a $8~\text{kHz}$, por lo que puede considerarse espacialmente homogéneo. Durante la carrera de la jornada 2, el nivel continuo equivalente del ruido de fondo fue de $69{,}3~\text{dB}$ en el sector A, $69{,}5~\text{dB}$ en los sectores B y C y $66{,}2~\text{dB}$ en la planta, y el de la voz del relator emitida por el sistema fue de $80{,}3$, $82{,}7$ y $78{,}6~\text{dB}$, respectivamente, según se detalla en la Tabla~\ref{tab:dia2} del Anexo~B, donde también se presenta la distribución espacial del nivel del barrido de la jornada 1. Los niveles de la jornada 2 son los que se emplean en el cálculo del STI con ruido, ya que representan la condición que enfrentaría un aviso de emergencia.
 
-Por octava, la señal se concentra en $500~\text{Hz}$ y $1~\text{kHz}$, donde supera al ruido en $14$ a $23~\text{dB}$, mientras que hacia los extremos la relación señal a ruido cae con rapidez, hasta valores de $10$ a $17~\text{dB}$ en $4~\text{kHz}$ y de $0$ a $8~\text{dB}$ en $8~\text{kHz}$. En la octava de $125~\text{Hz}$ la relación señal a ruido resulta baja e incluso negativa en las gradas. Esto responde principalmente a que las bocinas del sistema no reproducen de manera eficiente esa banda, por lo que el nivel registrado en ella corresponde en gran parte al ruido de fondo, que además incluye un tramo de mayor nivel atribuible al tránsito de la Av. del Libertador y a la reacción del público. Se trata, a su vez, de la banda de menor peso en el cálculo del STI.
+Por octava, según muestra la Figura~\ref{fig:senal_ruido}, la señal se concentra en $500~\text{Hz}$ y $1~\text{kHz}$, donde supera al ruido en $14$ a $23~\text{dB}$, mientras que hacia los extremos la relación señal a ruido cae con rapidez, hasta valores de $10$ a $17~\text{dB}$ en $4~\text{kHz}$ y de $0$ a $8~\text{dB}$ en $8~\text{kHz}$.
 
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{Figures/senal_ruido_octavas_v2.pdf}
+\caption{Nivel de la señal del relator y del ruido de fondo por octava durante la jornada 2, con la relación señal a ruido en dB sobre cada par de barras.}
+\label{fig:senal_ruido}
+\end{figure}
+
+
+En la octava de $125~\text{Hz}$ la relación señal a ruido resulta baja e incluso negativa en las gradas. Esto responde principalmente a que las bocinas del sistema no reproducen de manera eficiente esa banda, por lo que el nivel registrado en ella corresponde en gran parte al ruido de fondo, que además incluye un tramo de mayor nivel atribuible al tránsito de la Av. del Libertador y a la reacción del público. Se trata, a su vez, de la banda de menor peso en el cálculo del STI.
+
+\FloatBarrier
 \subsubsection{STI y ALcons}
 
-\todo{porque el masculino? no alcanza con poner STI y ya? tanto en texto como en figuras... es pregunta, no una orden Claude.}
+En la Figura~\ref{fig:sti_zonas} se presenta el STI de cada posición agrupado por sector, con y sin ruido de fondo, calculado para voz masculina según el criterio de la subsección~\ref{sec:criterio}. Con la señal y el ruido de la jornada 2, el STI medio de la zona de audiencia es de $0{,}57 \pm 0{,}03$, con un desvío de $0{,}06$ entre posiciones y valores entre $0{,}41$ y $0{,}70$, y el $92~\%$ de las posiciones alcanza un STI de $0{,}45$. El sector A resulta el más desfavorable, con una media de $0{,}499$ y un ALcons medio de $12{,}0~\%$, y el sector C el más favorable, con $0{,}63$ y $5{,}6~\%$. Dado que el ALcons se obtiene del STI mediante la Ecuación~\ref{eq:alcons}, sigue su misma tendencia y no aporta información independiente, aunque permite ubicar los resultados respecto de los umbrales habituales, ya que solo las posiciones M4, M8 y M11 del sector A superan el $15~\%$. Sin ruido, el STI medio asciende a $0{,}65$, de modo que el ruido de fondo reduce el índice en unas $0{,}09$ en promedio. Los valores de cada posición se listan en la Tabla~\ref{tab:sti-posiciones} del Anexo~B.
 
-En la Figura~\ref{fig:sti_zonas} se presenta el STI masculino de cada posición agrupado por sector, con y sin ruido de fondo. Con la señal y el ruido de la jornada 2, el STI medio de la zona de audiencia es de $0{,}57$, con un desvío de $0{,}06$ entre posiciones y valores entre $0{,}41$ y $0{,}70$, se tiene además que el $92~\%$ de las posiciones alcanza un STI de $0{,}45$. El sector A resulta el más desfavorable, con una media de $0{,}50$ y un ALcons medio de $12{,}0~\%$, y el sector C el más favorable, con $0{,}63$ y $5{,}6~\%$. Sin ruido, el STI medio asciende a $0{,}65$, de modo que el ruido de fondo reduce el índice en unas $0{,}09$ en promedio. Los valores de cada posición se listan en la Tabla~\ref{tab:sti-posiciones} del Anexo~C.
-
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=\linewidth]{Figures/sti_zonas_v2.pdf}
-\caption{STI masculino por posición en cada sector, con y sin ruido de fondo, junto con la media de cada sector.}
+\caption{STI por posición en cada sector, con y sin ruido de fondo, junto con la media de cada sector.}
 \label{fig:sti_zonas}
 \end{figure}
 
-
 La Figura~\ref{fig:mti} compara el MTI por octava promediado en cada sector. Sin ruido, el MTI se ubica entre $0{,}55$ y $0{,}83$ desde $250~\text{Hz}$ hacia arriba, y el sector A presenta los valores más bajos en todas las octavas, lo que indica que su respuesta temporal es la más degradada. Al incorporar el ruido, el MTI de las octavas centrales se mantiene próximo al valor sin ruido, mientras que en $125~\text{Hz}$ cae por debajo de $0{,}15$ y en $8~\text{kHz}$ se reduce a valores entre $0{,}39$ y $0{,}66$, en correspondencia con las bandas de menor relación señal a ruido.
 
-\todo{A la figura mti_octavas_v2 le falta la sombra de incertidumbre o bien los bigotes pero defasados asi no se superponen y se puede ver la desv estandar de cada sector!}
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=\linewidth]{Figures/mti_octavas_v2.pdf}
-\caption{MTI por octava promediado en cada sector, sin ruido y con ruido de fondo.}
+\caption{MTI por octava promediado en cada sector, sin ruido y con ruido de fondo, con su desviación estándar entre posiciones.}
 \label{fig:mti}
 \end{figure}
 
-La Figura~\ref{fig:mapa_sti} ubica el STI con ruido sobre la planta de la zona evaluada. Los valores inferiores a $0{,}45$ se concentran en las filas superiores del sector A, en las posiciones M4, M8 y M11, que es donde no se cuenta con una bocina en proximidades y además se tiene mas superficies reflectantes. Estas posiciónes también presentan los menores valores sin ruido, entre $0{,}50$ y $0{,}54$, mientras que el resto de la zona de audiencia supera $0{,}50$.
+La Figura~\ref{fig:mapa_sti} ubica el STI con ruido sobre la planta de la zona evaluada. Los valores inferiores a $0{,}45$ se concentran en las filas superiores del sector A, en las posiciones M4, M8 y M11, donde no hay una bocina próxima y abundan las superficies reflectantes. Estas posiciones también presentan los menores valores sin ruido, entre $0{,}50$ y $0{,}54$, mientras que el resto de la zona de audiencia supera $0{,}50$.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
-\includegraphics[width=0.75\linewidth]{Figures/mapa_sti_v2.pdf}
-\caption{Mapa del STI masculino con ruido de fondo sobre la vista en planta.}
+\includegraphics[width=1\linewidth]{Figures/mapa_sti_v2.pdf}
+\caption{Mapa del STI con ruido de fondo sobre la vista en planta, con el valor de cada posición. La línea a trazos indica el valor objetivo de $0{,}50$ y la punteada el mínimo de $0{,}45$.}
 \label{fig:mapa_sti}
 \end{figure}
 
+\subsubsection{\label{sec:distorsion}Distorsión Armónica}
+
+Durante las mediciones el sistema se percibía con una distorsión audible, por lo que se estimó la distorsión armónica en el sector B a partir de las respuestas al impulso de cada armónico que separa la deconvolución del barrido exponencial \cite{farina2000}. Según muestra la Figura~\ref{fig:distorsion}, predomina el tercer armónico y la distorsión armónica total, aproximada con el segundo y el tercer armónico, es de $25~\%$ en $500~\text{Hz}$, de $3{,}8~\%$ en $1~\text{kHz}$ y de $1{,}2~\%$ en $2~\text{kHz}$. En $250~\text{Hz}$ el tercer armónico supera a la fundamental, ya que esa octava se encuentra por debajo del rango útil de las bocinas \cite{rcf_hd3216t}, mientras que por encima de $2~\text{kHz}$ los armónicos no superan el ruido de fondo o quedan fuera del rango del barrido. Los valores corresponden a la cadena completa medida en el lugar y son indicativos, pero confirman una distorsión apreciable por debajo de $1~\text{kHz}$.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{Figures/distorsion_sectorB.pdf}
+\caption{Distorsión armónica por banda de octava en el sector B.}
+\label{fig:distorsion}
+\end{figure}
+
+\FloatBarrier
 \subsection{Zonas Críticas y Soluciones Recomendadas}
 \label{sec:zonas}
 
+\FloatBarrier
 \subsubsection{Zonas Críticas}
 
-\todo{esto no deberia ir aca, deberia ser marco teórico. y habria que re redactar biene esto.}
-La norma ISO 7240-19 exige que, en el $90~\%$ del área acústica, el STI$_\mathrm{r}$ masculino medio sea de al menos $0{,}50$ y el mínimo de al menos $0{,}45$ \cite{iso7240_19}. El criterio se verifica con la media de sus posiciones y con la proporción de posiciones que alcanzan $0{,}45$, según se resume en la Tabla~\ref{tab:sti-sectores}.
+La Tabla~\ref{tab:sti-sectores} resume, para cada sector, el STI medio y mínimo, la proporción de posiciones que alcanzan $0{,}45$ y el cumplimiento del criterio de la norma ISO 7240-19 descrito en la subsección~\ref{sec:criterio}.
 
 \input{tablas/sti_sectores}
 
-Con ese criterio, los sectores B y C y la planta cumplen con holgura, ya que todas sus posiciones superan $0{,}45$ y sus medias se ubican entre $0{,}57$ y $0{,}63$. El sector A, en cambio, no cumple, porque su media de $0{,}499$ queda apenas por debajo de $0{,}50$ y tres de sus once posiciones, M4, M8 y M11, no alcanzan $0{,}45$, de modo que solo el $73~\%$ de ellas lo supera. La zona de audiencia en su conjunto cumple en forma ajustada, con una media de $0{,}57$ y el $92~\%$ de las posiciones por encima de $0{,}45$, aunque esa conformidad descansa en que las tres posiciones deficientes representan menos del $10~\%$ del total. Si el requisito se leyera de forma estricta, con un mínimo de $0{,}45$ en todas las posiciones, ni el sector A ni el conjunto cumplirían, por lo que el sector A constituye la zona crítica del sistema.
+Con ese criterio, los sectores B y C y la planta cumplen con holgura, ya que todas sus posiciones superan $0{,}45$ y sus medias se ubican entre $0{,}57$ y $0{,}63$. El sector A, en cambio, no cumple, porque su media de $0{,}499$ queda apenas por debajo de $0{,}50$ y tres de sus once posiciones, M4, M8 y M11, no alcanzan $0{,}45$, de modo que solo el $73~\%$ de ellas lo supera. La zona de audiencia en su conjunto cumple en forma ajustada, con una media de $0{,}57$ y el $92~\%$ de las posiciones por encima de $0{,}45$, aunque esa conformidad descansa en que las tres posiciones deficientes representan menos del $10~\%$ del total. Si el requisito se leyera de forma estricta, con un mínimo de $0{,}45$ en todas las posiciones, ni el sector A ni el conjunto cumplirían, por lo que el sector A constituye la zona crítica del sistema, aun cuando su apartamiento del criterio es comparable con la incertidumbre de medición.
 
+\FloatBarrier
 \subsubsection{Soluciones Recomendadas}
 
-\todo{lo del enmascaramiento con +10dB, no lo entendi Claude.}
-El efecto de cada medida se evaluó recalculando el STI de cada respuesta al impulso con la MTF y el ruido de fondo medidos y con el nivel de señal modificado por octava. Un aumento parejo del nivel de los avisos produce mejoras reducidas, ya que con $3~\text{dB}$ adicionales el STI medio pasa de $0{,}57$ a $0{,}58$ y con $6~\text{dB}$ llega a $0{,}59$, mientras que con $10~\text{dB}$ deja de mejorar por efecto del enmascaramiento auditivo, que crece con el nivel. En ninguno de estos casos el sector A alcanza el criterio de la norma ISO 7240-19, ya que con $6~\text{dB}$ adicionales su media es de $0{,}52$ pero solo el $82~\%$ de sus posiciones supera $0{,}45$.
+Para orientar las soluciones se recalculó el STI de cada respuesta al impulso con el ruido de fondo medido y distintos niveles de señal. Un aumento parejo del nivel de los avisos produce mejoras reducidas, ya que con $3~\text{dB}$ adicionales el STI medio pasa de $0{,}57$ a $0{,}58$ y con $6~\text{dB}$ llega a $0{,}59$, y un aumento de $10~\text{dB}$ ya no aporta mejora. Esto se debe a que el nivel no modifica la degradación temporal de la respuesta al impulso, que limita el índice aun sin ruido, y a que la corrección por enmascaramiento de la norma crece con el nivel de cada octava, de modo que la mejora de la relación señal a ruido queda compensada por un mayor enmascaramiento de la octava siguiente. Con $6~\text{dB}$ adicionales, el sector A sigue sin cumplir el criterio, con una media de $0{,}52$ y solo el $82~\%$ de sus posiciones por encima de $0{,}45$.
 
-\todo{la mejor propuesta es cambiar el equipo por otro tipo por ejemplo coaxiales o bocinas mas nuevas, en sí, porque ademas del zumbido que es molesto, presenta que en esas bandas extramas no emite bien! y vos propones ecualizarlas lo cual me parece un despropósito. Por otro lado planificar mejor el area de cobertura de las bocinas que se encuentran en la aprte superior del balcon ya que pueden suponer que lleguen con delay con las que estan por debajo del balcon.. por lo cual esas o bien deberian apuntar a la tribuna del balcon superior o bien utilizarse un sistema de delays entre ambas para mejorar la inteligibilidad y no empeorarla por este degratamiento. También se debería estudiar una distribución distinta de las bocinas, concentrandose mas en las areas donde el público suele ubicarse con mayor frecuencia durante las carreras o bien contar con parlantes que soporten la exposición en ambiente exterior en esas posiciónes.}
+La limitación principal se encuentra en las octavas extremas. Según se indicó en la subsección~\ref{sec:niveles}, en $125~\text{Hz}$ la relación señal a ruido es negativa en las gradas, porque las bocinas no reproducen esa banda y el ruido de fondo registrado incluye el tránsito y el murmullo del público, cuyas características variaron ampliamente durante la grabación, mientras que en $8~\text{kHz}$ la relación se reduce a valores cercanos a $0~\text{dB}$ en el sector A y en la planta. Las bocinas RCF HD 3216T responden entre $250~\text{Hz}$ y $10~\text{kHz}$ con una tolerancia de $-10~\text{dB}$ \cite{rcf_hd3216t}, por lo que ecualizarlas no resuelve el problema, ya que se les pediría energía fuera de su banda útil. Como referencia, un escenario con $3~\text{dB}$ más de señal en $2~\text{kHz}$ y $6~\text{dB}$ más en $4$ y $8~\text{kHz}$ eleva el STI medio a $0{,}59$ y lleva al sector A a una media de $0{,}53$ con el $91~\%$ de sus posiciones por encima de $0{,}45$, lo que indica que un sistema capaz de reproducir esas octavas permitiría cumplir el criterio en toda la zona. La solución recomendada es, por lo tanto, reemplazar las bocinas por transductores de respuesta más extendida y aptos para exterior, como altavoces coaxiales, que además eliminarían el zumbido audible durante los silencios y reducirían la distorsión elevada que se registró por debajo de $1~\text{kHz}$, según se analizó en la subsección~\ref{sec:distorsion}.
 
-\todo{tambien hay que hablar que las bocinas por su geometria y su antiguedad tenian un gran componente de distorsión... y ruido durante la transmisión del mensaje pudiendo estar dañadas. Aunque hay que tener cuidado con esto porque es algo que estamos diciendo sin haber analizado la distorsión del sistema. Capaz si te da estaria bueno agregar un anexo de las componentes de distorsión que se tenia en general en un solo sector por ejemplo el Sector B.}
+En cuanto a la cobertura, las bocinas ubicadas por encima del balcón superior llegan a las gradas con retardo respecto de las ubicadas bajo el primer balcón, lo que degrada la inteligibilidad en lugar de reforzarla, por lo que conviene orientarlas hacia la tribuna del balcón superior o alinearlas temporalmente con las inferiores mediante retardos electrónicos. En el sector A, que no cuenta con una bocina próxima, es necesario incorporar una, y además debe reorientarse una bocina de la tribuna vecina que apunta hacia la Tribuna Paddock y cuya señal interfiere con la del sistema evaluado. Por último, la distribución de las bocinas debería replantearse para concentrar la cobertura en las zonas que el público ocupa con mayor frecuencia durante las carreras. Como complemento, dado que el ruido de fondo fluctúa con la actividad, un control automático de volumen gobernado por micrófonos sensores del ruido ambiente, habitual en los sistemas de evacuación por voz de aeropuertos y estaciones ferroviarias, permitiría sostener la relación señal a ruido en los momentos de mayor reacción del público.
 
-\todo{mencionas que la relacion señal a ruido en 125 es negativa pero en ninguna parte de esta sección aclaraste eso antes y no justificaste que pudo ser por ruidod e trafico o murmullo de las personas cuando se grabó ruido de fondo ya que la caracteristica del ambiente sonoro cambiaba ampliamente.}
-
-\todo{lo del micrófono y el AGC me parece re falopa pero interesante eso ya existe? se pueden proponer ejemplos de donde se usa eso? si es complicado no lo busques claude.}
-
-\todo{sobre lo ultimo de este parrafo sí, hace falta agregar una bocina en el sector A, ademas no se mencionó nunca que se tenia interferencia de otra bocina proveniente de otra tribuna vecina, la cual estaba apuntando hacia Paddock, lo cual habria que reorientar para evitar la interferencia de señales.}
-
-La medida más efectiva es ecualizar el canal de emergencia con un realce de $3~\text{dB}$ en $2~\text{kHz}$ y de $6~\text{dB}$ en $4$ y $8~\text{kHz}$, las octavas de mayor peso en las que la relación señal a ruido es menor, con lo que el STI medio asciende a $0{,}59$, el mínimo a $0{,}44$ y el sector A pasa a cumplir, con una media de $0{,}53$ y el $91~\%$ de sus posiciones por encima de $0{,}45$. Un realce en $125~\text{Hz}$, en cambio, no modifica el resultado, porque en esa octava la relación señal a ruido es negativa y las bocinas no la reproducen de manera eficiente, por lo que conviene incluso atenuarla para liberar potencia. Sin ruido de fondo, el sector A alcanzaría una media de $0{,}59$ con todas sus posiciones por encima de $0{,}45$, lo que indica que su limitación principal es el ruido y no la respuesta temporal, de modo que un control automático de ganancia gobernado por un micrófono sensor del ruido ambiente complementaría la ecualización durante los momentos de mayor actividad. Como medida de cobertura, en las filas superiores del sector A conviene además aumentar el nivel directo, ya sea reorientando las bocinas más próximas hacia esa zona o incorporando una bocina adicional.
-
-
-\todo{siento que la seccion esta de recomendaciones es al pedo... la pide la consigna? es re redundante.}
+\FloatBarrier
 \subsubsection{Recomendaciones para la Evaluación de la Inteligibilidad en este Tipo de Espacios}
 
-En recintos abiertos con ruido de fondo fluctuante, la medición debe realizarse en condiciones de uso o corregirse con niveles de señal y de ruido registrados durante la actividad, dado que una evaluación con el predio vacío sobreestima la inteligibilidad, que en este caso pasaría de $0{,}57$ a $0{,}65$. Con el método indirecto resulta conveniente registrar con equipos calibrados tanto la voz emitida por el sistema como el ruido de fondo en cada sector y considerar el escenario de mayor actividad, cuyo ruido es el que enfrentaría un aviso de emergencia. La grilla de posiciones debe cubrir toda la zona de audiencia, bajo y entre las bocinas, con repeticiones en cada punto que permitan estimar la dispersión, y cada cadena de medición debe calibrarse y verificarse para evitar saturaciones. Como criterio de aceptación se recomienda el de la norma ISO 7240-19, con un STI$_\mathrm{r}$ masculino medio de al menos $0{,}50$ y un mínimo de $0{,}45$ en el $90~\%$ de cada área acústicamente distinguible \cite{iso7240_19}, e informar junto con el resultado la ocupación, el ruido, el nivel del aviso, el método y la edición de la norma IEC 60268-16 empleada \cite{iec60268_16}.
+En recintos abiertos con ruido fluctuante, la evaluación debe basarse en niveles de señal y de ruido registrados durante la actividad, ya que con el predio vacío la inteligibilidad se sobreestima, que en este caso pasaría de $0{,}57$ a $0{,}65$. La grilla debe cubrir toda la zona de audiencia, bajo y entre las bocinas, con repeticiones por posición, y el barrido debe excitar las siete octavas del índice. Como valores mínimos se recomiendan los de la norma ISO 7240-19, con un STI$_\mathrm{r}$ medio de al menos $0{,}50$ y un mínimo de $0{,}45$ en el $90~\%$ de cada área acústicamente distinguible \cite{iso7240_19}, informados junto con su incertidumbre.
 
+\FloatBarrier
 \subsection{Relación entre $\tau_\mathrm{e}$ y la Inteligibilidad}
 \label{sec:taue}
 
-\todo{habría que estudiar tambien si hay correlacion con el rango y variabilidad del tau_e que se obtiene del software que hice ACF_IACF_PY}
-
-\todo{En general lo que está acá esta bastante bien lo que dice y los resultados obtenidos!}
-La duración efectiva $\tau_\mathrm{e}$ indica durante cuánto tiempo la señal de voz se mantiene similar a sí misma desplazada en el tiempo, de modo que una vocal sostenida presenta un $\tau_\mathrm{e}$ largo y una consonante o un transitorio, uno corto. Como $\tau_\mathrm{e}$ varía a lo largo de la frase, en cada posición se resume con la mediana de la serie de $\tau_\mathrm{e}$ obtenida con la ACF corriente, según se describe en la subsección~\ref{sec:metodologia}. La voz anecoica original presenta una mediana de $25{,}6~\text{ms}$, mientras que, una vez convolucionada con las respuestas al impulso medidas y sumado el ruido de fondo, la mediana promedio asciende a $85{,}5~\text{ms}$ en el sector A, $60{,}7~\text{ms}$ en el sector B, $56{,}5~\text{ms}$ en el sector C y $52{,}0~\text{ms}$ en la planta. La reverberación y las llegadas tardías prolongan la semejanza de la señal consigo misma, por lo que $\tau_\mathrm{e}$ aumenta a medida que el canal se degrada.
-
-\todo{porque se usa spearman?? croe que con Pearson es suficiente e incluso es lo adecuado!!}
+La duración efectiva $\tau_\mathrm{e}$ indica durante cuánto tiempo la señal de voz se mantiene similar a sí misma desplazada en el tiempo, de modo que una vocal sostenida presenta un $\tau_\mathrm{e}$ largo y una consonante o un transitorio, uno corto. Como $\tau_\mathrm{e}$ varía a lo largo de la frase, en cada posición se resume con la mediana de la serie de $\tau_\mathrm{e}$ obtenida con la ACF móvil, según se describe en la subsección~\ref{sec:metodologia}. La voz anecoica original presenta una mediana de $25{,}6~\text{ms}$, mientras que, una vez convolucionada con las respuestas al impulso medidas y sumado el ruido de fondo, la mediana promedio asciende a $85{,}5~\text{ms}$ en el sector A, $60{,}7~\text{ms}$ en el sector B, $56{,}5~\text{ms}$ en el sector C y $52{,}0~\text{ms}$ en la planta. La reverberación y las llegadas tardías prolongan la semejanza de la señal consigo misma, por lo que $\tau_\mathrm{e}$ aumenta a medida que el canal se degrada.
 
 \begin{figure}[htbp]
 \centering
@@ -93,19 +102,4 @@ La duración efectiva $\tau_\mathrm{e}$ indica durante cuánto tiempo la señal 
 \label{fig:taue}
 \end{figure}
 
-En la Figura~\ref{fig:taue} se presenta la mediana de $\tau_\mathrm{e}$ de cada una de las $38$ posiciones frente a su STI con ruido de fondo. Ambas magnitudes presentan una correlación negativa fuerte, con un coeficiente de Pearson de $r = -0{,}78$ y un coeficiente de Spearman de $\rho = -0{,}70$, ambos con $p < 0{,}001$, de modo que las posiciones con mayor $\tau_\mathrm{e}$ son las de menor inteligibilidad. Las posiciones del sector A, que concentran los menores valores de STI, presentan las medianas más altas, por encima de $90~\text{ms}$ en las tres posiciones que no alcanzan $0{,}45$. La relación responde a que ambos parámetros reflejan el efecto de la respuesta temporal del sistema y del recinto sobre la envolvente del habla, aunque $\tau_\mathrm{e}$ depende además de la señal de voz empleada y de los parámetros de cálculo de la ACF, por lo que no reemplaza al STI sino que lo complementa.
-
-
-\todo{creo que esto de incertidumbre es muy al pedo... o no sé me parece. porque no se si lo piden, y en otros trabajos no lo presentamos. capaz si es util presentar esto en cada reporte de resultados que se hizo en las demas partes de resultados.}
-\subsection{Cálculo de Incertidumbre}
-\label{sec:incertidumbre}
-
-La incertidumbre del STI en cada posición se evaluó según la GUM \cite{jcgm100}. La repetibilidad entre tomas se estimó como incertidumbre tipo A a partir del desvío entre las tomas de cada posición dividido por la raíz de su cantidad. Las restantes fuentes actúan sobre los niveles de señal y de ruido por octava: la calibración, con una incertidumbre típica de $0{,}23~\text{dB}$ por equipo correspondiente a un calibrador clase 1 de la norma IEC 60942, la variabilidad temporal de la señal y del ruido de la jornada 2, estimada como tipo A sobre tramos de $10~\text{s}$, de entre $0{,}3$ y $2{,}8~\text{dB}$ según la octava, y el ajuste espacial del nivel de señal por posición, de entre $0{,}5$ y $1{,}6~\text{dB}$, junto con la diferencia entre equipos en la planta. Dado que el STI no es lineal en los niveles, estas fuentes se propagaron por Monte Carlo con $400$ sorteos, cuyo desvío constituye $u_B$, y para cada posición se obtuvo
-
-\begin{equation}
-    u_c = \sqrt{u_A^2 + u_B^2}, \qquad U = 2\,u_c.
-\end{equation}
-
-\input{tablas/incertidumbre}
-
-La incertidumbre expandida resulta de $0{,}03$ en mediana, con valores entre $0{,}02$ y $0{,}08$ según la posición, y la contribución dominante es la variabilidad temporal de la señal y del ruido, seguida por el ajuste espacial, mientras que la calibración y la repetibilidad aportan poco. Con esta incertidumbre, la media del conjunto supera $0{,}50$ con certeza, pero la diferencia entre la media del sector A, de $0{,}499$, y el valor objetivo de $0{,}50$ no es significativa, y cuatro de sus once posiciones quedan dentro del intervalo de $\pm U$ alrededor de $0{,}45$. Por lo tanto, el incumplimiento del sector A y el cumplimiento ajustado del conjunto deben interpretarse como resultados en el límite del criterio, lo que refuerza la conveniencia de aplicar las mejoras propuestas en ese sector.
+En la Figura~\ref{fig:taue} se presenta la mediana de $\tau_\mathrm{e}$ de cada una de las $38$ posiciones frente a su STI con ruido de fondo. Ambas magnitudes presentan una correlación lineal negativa fuerte, con un coeficiente de Pearson de $r = -0{,}78$ y $p < 0{,}001$, de modo que las posiciones con mayor $\tau_\mathrm{e}$ son las de menor inteligibilidad. Las posiciones del sector A, que concentran los menores valores de STI, presentan las medianas más altas, por encima de $90~\text{ms}$ en las tres posiciones que no alcanzan $0{,}45$. La relación responde a que ambos parámetros reflejan el efecto de la respuesta temporal del sistema y del recinto sobre la envolvente del habla, aunque $\tau_\mathrm{e}$ depende además de la señal de voz empleada y de los parámetros de cálculo de la ACF, por lo que no reemplaza al STI sino que lo complementa. Como medidas de la variabilidad de $\tau_\mathrm{e}$ a lo largo de la frase se evaluaron además su rango y la diferencia entre sus percentiles $90$ y $10$, que presentan correlaciones más débiles con el STI, con $r = -0{,}44$ y $r = -0{,}50$, respectivamente, mientras que el valor mínimo, $(\tau_\mathrm{e})_\mathrm{min}$, no presenta correlación, con $r = 0{,}25$, por lo que la mediana resulta el estadístico más representativo.
